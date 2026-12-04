@@ -1009,10 +1009,21 @@
         return Math.min(bottomY, Math.max(triggerPx + 40, Math.round(bottomY * 0.55)));
       };
 
+      let heroSnapTarget = null;
+
       const snapToHeroStage = (targetTop) => {
-        window.__heroSnapLockUntil = Date.now() + 780;
+        heroSnapTarget = targetTop;
+        window.__heroSnapLockUntil = Date.now() + 850;
         window.scrollTo({ top: targetTop, behavior: reduceMotion ? 'auto' : 'smooth' });
       };
+
+      window.addEventListener('scroll', () => {
+        if (!window.__heroSnapLockUntil || Date.now() >= window.__heroSnapLockUntil || heroSnapTarget === null) return;
+        const lockY = getStoryLockY();
+        if (heroSnapTarget === lockY && window.scrollY > lockY + 8) {
+          window.scrollTo({ top: lockY, behavior: 'instant' });
+        }
+      }, { passive: true });
 
       window.addEventListener('wheel', (e) => {
         if (e.ctrlKey || e.metaKey || e.deltaY === 0) return;
@@ -1040,34 +1051,55 @@
         heroTouchY = e.touches[0].clientY;
         heroTouchActive = true;
       }, { passive: true });
-      window.addEventListener('touchmove', (e) => {
-        if (!heroTouchActive || !e.touches || e.touches.length !== 1) return;
-        if (document.querySelector('dialog[open]')) return;
-        if (window.__heroSnapLockUntil && Date.now() < window.__heroSnapLockUntil) {
-          e.preventDefault();
-          return;
-        }
-        const dy = e.touches[0].clientY - heroTouchY;
+
+      const handleHeroTouchGesture = (dy, e) => {
         const lockY = getStoryLockY();
         const bottomY = getHeroBottomY();
-        if (!showingStories && window.scrollY < lockY * 0.7 && dy < -14) {
+        if (!showingStories && window.scrollY < lockY * 0.7 && dy < -10) {
           heroTouchActive = false;
-          e.preventDefault();
+          if (e && e.cancelable) e.preventDefault();
           snapToHeroStage(lockY);
-          return;
+          return true;
         }
-        if (showingStories && window.scrollY <= lockY + 28 && dy > 18) {
+        if (showingStories && window.scrollY <= lockY + 28 && dy > 14) {
           heroTouchActive = false;
-          e.preventDefault();
+          if (e && e.cancelable) e.preventDefault();
           snapToHeroStage(0);
+          return true;
+        }
+        if (window.scrollY > lockY + 28 && window.scrollY < bottomY + 220 && dy > 16) {
+          heroTouchActive = false;
+          if (e && e.cancelable) e.preventDefault();
+          snapToHeroStage(lockY);
+          return true;
+        }
+        return false;
+      };
+
+      window.addEventListener('touchmove', (e) => {
+        if (!e.touches || e.touches.length !== 1) return;
+        if (document.querySelector('dialog[open]')) return;
+        if (window.__heroSnapLockUntil && Date.now() < window.__heroSnapLockUntil) {
+          if (e.cancelable) e.preventDefault();
           return;
         }
-        if (window.scrollY > lockY + 28 && window.scrollY < bottomY + 180 && dy > 20) {
-          heroTouchActive = false;
+        if (!heroTouchActive) return;
+        const dy = e.touches[0].clientY - heroTouchY;
+        // Pre-empt native browser fling momentum while inside the Hero top zone
+        if (!showingStories && window.scrollY <= 12 && dy < -2 && e.cancelable) {
           e.preventDefault();
-          snapToHeroStage(lockY);
         }
+        handleHeroTouchGesture(dy, e);
       }, { passive: false });
+
+      window.addEventListener('touchend', (e) => {
+        if (!heroTouchActive || !e.changedTouches || !e.changedTouches.length) return;
+        const dy = e.changedTouches[0].clientY - heroTouchY;
+        heroTouchActive = false;
+        if (document.querySelector('dialog[open]')) return;
+        if (window.__heroSnapLockUntil && Date.now() < window.__heroSnapLockUntil) return;
+        handleHeroTouchGesture(dy, null);
+      }, { passive: true });
 
       document.querySelectorAll('[data-scroll-stories]').forEach((link) => {
         link.addEventListener('click', (e) => {
