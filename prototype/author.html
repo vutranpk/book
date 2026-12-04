@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Giới thiệu tác giả Phan Minh Thông — Chủ tịch Phúc Sinh Group, tác giả 5 ấn phẩm về kinh doanh quốc tế, nông sản Việt và cuộc sống.">
+  <title>Tác giả Phan Minh Thông — Tủ sách Phan Minh Thông</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind.config.js"></script>
+</head>
+<body class="bg-canvas text-ink font-sans antialiased selection:bg-accent-soft selection:text-ink">
+
+  <!-- NAVIGATION DRAWER (NAVY EDITORIAL INDEX) -->
+  <div id="mobile-menu" data-mobile-drawer class="hidden fixed inset-0 z-50" role="dialog" aria-modal="true" aria-label="Menu điều hướng" tabindex="-1">
+    <div data-mobile-drawer-close data-mobile-backdrop class="fixed inset-0 bg-ink/55 backdrop-blur-[2px] opacity-0 transition-opacity duration-[380ms] ease-out motion-reduce:transition-none"></div>
+    <aside data-mobile-panel class="fixed inset-y-0 right-0 w-full max-w-xs bg-gradient-to-b from-surface-dark-deep to-surface-dark text-white p-6 flex flex-col justify-between border-l border-white/10 shadow-2xl translate-x-full transition-transform duration-[420ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-white/15">
+          <span class="font-display font-semibold text-lg uppercase tracking-wide text-white">Phan Minh Thông</span>
+          <button type="button" data-mobile-drawer-close aria-label="Đóng menu" class="min-h-[44px] min-w-[44px] flex items-center justify-center text-white/80 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-soft">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path vector-effect="non-scaling-stroke" d="M18 6 6 18"/><path vector-effect="non-scaling-stroke" d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+        <nav class="mt-7 flex flex-col divide-y divide-white/10 uppercase">
+          <a href="index.html#moi-nhat" data-mobile-drawer-close class="min-h-[52px] py-3 flex items-baseline gap-4 text-white hover:text-accent-soft transition-colors">
+            <span class="font-display font-bold text-xs text-accent-soft tabular-nums">01</span>
+            <span class="font-display font-semibold text-xl tracking-wide">Câu chuyện</span>
+          </a>
+          <a href="author.html" aria-current="page" data-mobile-drawer-close class="min-h-[52px] py-3 flex items-baseline gap-4 text-accent-soft transition-colors">
+            <span class="font-display font-bold text-xs text-accent-soft tabular-nums">02</span>
+            <span class="font-display font-semibold text-xl tracking-wide">Tác giả</span>
+          </a>
+          <a href="index.html#kho-sach" data-mobile-drawer-close class="min-h-[52px] py-3 flex items-baseline gap-4 text-white hover:text-accent-soft transition-colors">
+            <span class="font-display font-bold text-xs text-accent-soft tabular-nums">03</span>
+            <span class="font-display font-semibold text-xl tracking-wide">Tủ sách</span>
+          </a>
+          <a href="news.html" data-mobile-drawer-close class="min-h-[52px] py-3 flex items-baseline gap-4 text-white hover:text-accent-soft transition-colors">
+            <span class="font-display font-bold text-xs text-accent-soft tabular-nums">04</span>
+            <span class="font-display font-semibold text-xl tracking-wide">Báo chí &amp; Độc giả</span>
+          </a>
+        </nav>
+        <a href="book-detail.html?preset=editorial&amp;book=book-5" class="mt-5 min-h-[44px] inline-flex items-center gap-2 text-sm font-medium text-white/75 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-soft">
+          <span>Chi tiết sách mới</span>
+          <svg class="w-4 h-4 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+        </a>
+      </div>
+      <button type="button" data-mobile-drawer-close data-contact-trigger data-book-id="book-5" class="w-full min-h-[48px] px-5 py-3 rounded-xl bg-white text-ink text-sm font-medium text-center hover:bg-accent hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-soft transition-colors duration-200">
+        Liên hệ tư vấn
+      </button>
+    </aside>
+  </div>
+
+  <!-- EDITORIAL HEADER (SYNCED SOLID WHITE ON LIGHT SUBPAGE) -->
+  <header data-site-header data-header-mode="solid" class="fixed top-0 inset-x-0 z-40 w-full bg-surface text-ink shadow-[0_6px_24px_-12px_rgba(10,36,84,0.12)] transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8">
+      <div class="h-16 lg:h-20 flex items-center justify-between gap-4">
+        <a href="index.html" data-header-brand class="min-h-[44px] inline-flex items-center font-display text-base sm:text-xl font-semibold uppercase tracking-[0.08em] text-ink whitespace-nowrap hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" aria-label="Tủ sách Phan Minh Thông, trang chủ">
+          <span>Phan Minh Thông</span>
+        </a>
+
+        <div class="flex items-center justify-end gap-5 lg:gap-7">
+          <nav aria-label="Điều hướng chính" data-header-nav-group class="hidden lg:flex items-center gap-3.5 text-sm font-medium text-ink-secondary transition-colors">
+            <a href="index.html#moi-nhat" data-header-nav class="min-h-[44px] inline-flex items-center hover:text-ink transition-colors">Câu chuyện</a>
+            <span data-header-slash aria-hidden="true" class="text-hairline select-none">/</span>
+            <a href="author.html" aria-current="page" data-header-nav class="min-h-[44px] inline-flex items-center text-ink font-semibold transition-colors">Tác giả</a>
+            <span data-header-slash aria-hidden="true" class="text-hairline select-none">/</span>
+            <a href="index.html#kho-sach" data-header-nav class="min-h-[44px] inline-flex items-center hover:text-ink transition-colors">Tủ sách</a>
+            <span data-header-slash aria-hidden="true" class="text-hairline select-none">/</span>
+            <a href="news.html" data-header-nav class="min-h-[44px] inline-flex items-center hover:text-ink transition-colors">Báo chí</a>
+          </nav>
+          <button type="button" data-contact-trigger data-book-id="book-5" data-header-cta class="hidden lg:inline-flex items-center justify-center gap-2 min-h-[42px] px-5 rounded-xl border border-ink text-ink text-sm font-medium hover:bg-ink hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span>Liên hệ tư vấn</span>
+            <svg class="w-4 h-4 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </button>
+          <button type="button" data-mobile-menu-toggle aria-controls="mobile-menu" aria-expanded="false" aria-label="Mở menu" class="lg:hidden min-h-[44px] min-w-[44px] flex items-center justify-center text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <svg class="w-5 h-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01. AUTHOR HERO PORTRAIT & BIO -->
+    <section class="pt-24 pb-10 lg:pt-36 lg:pb-24 bg-surface">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-16 items-center">
+        <div class="lg:col-span-6">
+          <a href="index.html" class="inline-flex items-center gap-2 min-h-[44px] text-sm font-medium text-ink-secondary hover:text-accent transition-colors">
+            <svg class="w-4 h-4" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+            <span>Trang chủ</span>
+          </a>
+
+          <p class="mt-6 text-xs font-semibold uppercase tracking-[0.18em] text-accent">Chủ tịch Phúc Sinh Group</p>
+          <h1 class="mt-3 font-display font-semibold text-4xl sm:text-5xl lg:text-6xl leading-[3rem] sm:leading-[3.85rem] lg:leading-[4.5rem] text-ink">Phan Minh Thông</h1>
+          <p class="mt-5 text-base sm:text-lg leading-relaxed text-ink-secondary max-w-xl">
+            Hơn hai thập kỷ đưa hồ tiêu, cà phê và nông sản Việt Nam ra thương trường quốc tế, ông viết lại những câu chuyện thật về quản trị, văn hóa và bản lĩnh doanh nhân Việt.
+          </p>
+
+          <dl class="mt-6 pt-6 lg:mt-10 lg:pt-8 border-t border-hairline grid grid-cols-3 gap-5 sm:gap-6 max-w-lg">
+            <div>
+              <dt class="font-display text-3xl sm:text-4xl font-bold text-ink tabular-nums leading-none">20+</dt>
+              <dd class="mt-2 text-xs text-ink-muted">Năm thương trường</dd>
+            </div>
+            <div>
+              <dt class="font-display text-3xl sm:text-4xl font-bold text-ink tabular-nums leading-none">05</dt>
+              <dd class="mt-2 text-xs text-ink-muted">Tác phẩm xuất bản</dd>
+            </div>
+            <div>
+              <dt class="font-display text-3xl sm:text-4xl font-bold text-ink tabular-nums leading-none">02</dt>
+              <dd class="mt-2 text-xs text-ink-muted">Việt Nam &amp; London</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="lg:col-span-6">
+          <div class="aspect-[4/5] w-full max-w-[480px] lg:ml-auto overflow-hidden bg-canvas shadow-[0_24px_48px_-24px_rgba(13,27,42,0.24)]">
+            <img src="images/phan-minh-thong.jpg" alt="Tác giả Phan Minh Thông" class="h-full w-full object-cover object-top">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02. HÀNH TRÌNH VIẾT SÁCH & TRIẾT LÝ -->
+    <section class="py-10 lg:py-24 bg-canvas">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-16 items-start">
+        <div class="lg:col-span-5">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-accent mb-3">Góc nhìn tác giả</p>
+          <h2 class="font-display font-semibold text-4xl sm:text-5xl leading-[3rem] sm:leading-[3.85rem] text-ink">Từ nông trại đến trang sách.</h2>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6 text-base sm:text-lg leading-[1.85] text-ink-secondary">
+          <p class="text-ink">
+            Với Phan Minh Thông, viết sách không phải là việc tách rời khỏi công việc điều hành doanh nghiệp, mà là cách ghi chép trung thực những trải nghiệm giữa những chuyến bay, nông trại nguyên liệu và bàn đàm phán xuyên châu lục.
+          </p>
+          <p>
+            Từ cuốn sách đầu tay năm 2017 đến ấn phẩm thứ năm năm 2026, mỗi trang viết đều xoay quanh con người: người nông dân giữ chuẩn mực đầu nguồn, đội ngũ kỹ sư bền bỉ với từng mùa vụ và những đối tác quốc tế đặt niềm tin vào hàng Việt.
+          </p>
+          <blockquote class="pt-6 border-t border-hairline font-display text-2xl sm:text-3xl leading-[2.4rem] sm:leading-[2.9rem] text-ink">
+            “Đằng sau mỗi container hàng xuất khẩu là văn hóa, lòng tự trọng và những câu chuyện con người.”
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. DÒNG THỜI GIAN 5 ẤN PHẨM (2017 — 2026) -->
+    <section class="py-10 lg:py-24 bg-surface">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 lg:gap-6 pb-6 lg:pb-10 border-b border-hairline">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-accent mb-3">Tác phẩm đã phát hành</p>
+            <h2 class="font-display font-semibold text-4xl sm:text-5xl leading-[3rem] sm:leading-[3.85rem] text-ink">Năm cuốn sách.<br>Một hành trình.</h2>
+          </div>
+          <span class="font-display font-bold text-2xl sm:text-3xl text-ink/30 tabular-nums">2017 — 2026</span>
+        </div>
+
+        <div class="divide-y divide-hairline">
+          <a href="book-detail.html?preset=editorial&amp;book=book-5" class="group py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-canvas/50 px-2 transition-colors">
+            <div class="flex items-baseline gap-6">
+              <span class="font-display font-bold text-lg text-accent tabular-nums shrink-0">2026</span>
+              <div>
+                <h3 class="font-display font-semibold text-2xl leading-[2.35rem] text-ink group-hover:text-accent transition-colors">Việt Nam &amp; Thế giới: Chuyện kinh doanh &amp; Cuộc sống</h3>
+                <p class="text-sm text-ink-secondary">Ấn phẩm thứ năm · 23 câu chuyện thương trường quốc tế và văn hóa.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-accent shrink-0"><span>Chi tiết</span><svg class="w-4 h-4" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+          </a>
+
+          <a href="book-detail.html?preset=visual&amp;book=book-3" class="group py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-canvas/50 px-2 transition-colors">
+            <div class="flex items-baseline gap-6">
+              <span class="font-display font-bold text-lg text-ink-muted tabular-nums shrink-0">2025</span>
+              <div>
+                <h3 class="font-display font-semibold text-2xl leading-[2.35rem] text-ink group-hover:text-accent transition-colors">Nông sản Việt Nam &amp; Thế giới</h3>
+                <p class="text-sm text-ink-secondary">Câu chuyện đưa hồ tiêu, cà phê và nông sản Việt Nam ra thị trường toàn cầu.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-ink-secondary group-hover:text-accent shrink-0"><span>Chi tiết</span><svg class="w-4 h-4" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+          </a>
+
+          <a href="book-detail.html?preset=modern&amp;book=book-4" class="group py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-canvas/50 px-2 transition-colors">
+            <div class="flex items-baseline gap-6">
+              <span class="font-display font-bold text-lg text-ink-muted tabular-nums shrink-0">2024</span>
+              <div>
+                <h3 class="font-display font-semibold text-2xl leading-[2.35rem] text-ink group-hover:text-accent transition-colors">Overcoming Business Journeys</h3>
+                <p class="text-sm text-ink-secondary">Ấn bản tiếng Anh phát hành tại London (Novum Publishing) — tuyển tập câu chuyện thương trường và ghi chép riêng.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-ink-secondary group-hover:text-accent shrink-0"><span>Chi tiết</span><svg class="w-4 h-4" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+          </a>
+
+          <a href="book-detail.html?preset=modern&amp;book=book-2" class="group py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-canvas/50 px-2 transition-colors">
+            <div class="flex items-baseline gap-6">
+              <span class="font-display font-bold text-lg text-ink-muted tabular-nums shrink-0">2020</span>
+              <div>
+                <h3 class="font-display font-semibold text-2xl leading-[2.35rem] text-ink group-hover:text-accent transition-colors">Vượt lên, những con đường kinh doanh</h3>
+                <p class="text-sm text-ink-secondary">Hành trình vượt khó và kinh nghiệm xây dựng niềm tin với đối tác quốc tế.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-ink-secondary group-hover:text-accent shrink-0"><span>Chi tiết</span><svg class="w-4 h-4" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+          </a>
+
+          <a href="book-detail.html?preset=editorial&amp;book=book-1" class="group py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-canvas/50 px-2 transition-colors">
+            <div class="flex items-baseline gap-6">
+              <span class="font-display font-bold text-lg text-ink-muted tabular-nums shrink-0">2017</span>
+              <div>
+                <h3 class="font-display font-semibold text-2xl leading-[2.35rem] text-ink group-hover:text-accent transition-colors">Sáng tạo không giới hạn trong kinh doanh</h3>
+                <p class="text-sm text-ink-secondary">Tác phẩm đầu tay về tư duy sáng tạo và cách tìm cơ hội từ trải nghiệm thực tế.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-ink-secondary group-hover:text-accent shrink-0"><span>Chi tiết</span><svg class="w-4 h-4" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (SHARED MIDNIGHT NAVY) -->
+  <footer class="relative overflow-hidden bg-gradient-to-b from-surface-dark-deep to-surface-dark text-white/65 pt-10 lg:pt-24 pb-7 lg:pb-12">
+    <div aria-hidden="true" class="pointer-events-none select-none absolute -bottom-3 sm:-bottom-5 right-4 sm:right-8 font-display font-bold text-[64px] sm:text-[128px] lg:text-[176px] leading-none tracking-[-0.03em] text-white/[0.035] tabular-nums whitespace-nowrap">2017 — 2026</div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-8">
+      <div class="pb-8 lg:pb-14 grid grid-cols-1 lg:grid-cols-12 gap-9 lg:gap-16 items-start">
+        <div class="lg:col-span-5">
+          <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-accent-soft mb-2.5 sm:mb-3">Tủ sách doanh nhân</p>
+          <h2 class="font-display font-semibold text-3xl sm:text-5xl text-white leading-[2.45rem] sm:leading-[3.85rem]">Phan Minh Thông</h2>
+          <p class="mt-3 sm:mt-4 text-sm sm:text-base text-white/60 leading-relaxed max-w-md">
+            Năm ấn phẩm ghi lại hành trình đưa nông sản Việt Nam ra thương trường quốc tế.
+          </p>
+          <div class="mt-6 pt-5 border-t border-white/10 space-y-2.5 text-sm text-white/75 max-w-md">
+            <p class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-accent-soft shrink-0 mt-0.5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>246–248 Võ Văn Kiệt, TP. Hồ Chí Minh</span>
+            </p>
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+              <a href="tel:0911197705" class="inline-flex items-center gap-2 hover:text-white transition-colors tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-soft rounded">
+                <svg class="w-4 h-4 text-accent-soft shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>0911197705</span>
+              </a>
+              <a href="mailto:cs@kcoffee.vn" class="inline-flex items-center gap-2 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-soft rounded">
+                <svg class="w-4 h-4 text-accent-soft shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>cs@kcoffee.vn</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 lg:col-start-7">
+          <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-white/45 mb-4">Liên hệ &amp; hỗ trợ</h3>
+          <dl class="divide-y divide-white/10 border-y border-white/10">
+            <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+              <dt class="sm:col-span-4 text-xs font-semibold uppercase tracking-[0.08em] text-white">Kênh chính thức</dt>
+              <dd class="sm:col-span-8 text-sm text-white/65 leading-relaxed">Hướng dẫn tìm mua ấn phẩm chính hãng.</dd>
+            </div>
+            <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+              <dt class="sm:col-span-4 text-xs font-semibold uppercase tracking-[0.08em] text-white">Chữ ký tác giả</dt>
+              <dd class="sm:col-span-8 text-sm text-white/65 leading-relaxed">Hỗ trợ đăng ký đề tên riêng theo yêu cầu.</dd>
+            </div>
+            <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+              <dt class="sm:col-span-4 text-xs font-semibold uppercase tracking-[0.08em] text-white">Quà tặng doanh nghiệp</dt>
+              <dd class="sm:col-span-8 text-sm text-white/65 leading-relaxed">Tư vấn số lượng lớn &amp; đóng hộp đồng bộ.</dd>
+            </div>
+          </dl>
+          <div class="mt-4">
+            <button type="button" data-contact-trigger data-book-id="book-5" class="group min-h-[44px] inline-flex items-center gap-2 text-sm font-medium text-accent-soft hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-soft">
+              <span>Mở biểu mẫu tư vấn</span>
+              <svg class="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <nav aria-label="Điều hướng cuối trang" class="py-6 border-t border-white/10 flex flex-wrap items-center gap-x-4 sm:gap-x-6 gap-y-2.5 text-[11px] font-semibold uppercase tracking-[0.12em] sm:tracking-[0.16em] text-white/60">
+        <a href="index.html#moi-nhat" class="py-1 hover:text-white transition-colors">Câu chuyện</a>
+        <a href="author.html" class="py-1 text-white transition-colors">Tác giả</a>
+        <a href="index.html#kho-sach" class="py-1 hover:text-white transition-colors">Tủ sách</a>
+        <a href="index.html#combo-boxset" class="py-1 hover:text-white transition-colors">Boxset</a>
+        <a href="news.html" class="py-1 hover:text-white transition-colors">Báo chí</a>
+      </nav>
+
+      <div class="pt-2 text-xs text-white/45">
+        <span>&copy; 2026 Tủ Sách Phan Minh Thông.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BACK TO TOP -->
+  <button type="button" data-back-to-top aria-label="Về đầu trang" class="fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-40 w-11 h-11 rounded-full bg-ink/90 text-white shadow-[0_10px_25px_-8px_rgba(13,27,42,0.45)] backdrop-blur-sm flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300 hover:bg-accent hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 motion-reduce:transition-none">
+    <svg class="w-5 h-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- CONTACT & CONSULTATION DRAWER (EDITORIAL · NO CART) -->
+  <dialog data-contact-drawer aria-labelledby="contact-drawer-title" class="fixed inset-0 m-0 ml-auto h-[100dvh] max-h-none w-full max-w-[480px] bg-surface text-ink p-0 border-0 border-l border-hairline shadow-2xl overscroll-contain backdrop:bg-ink/45 backdrop:backdrop-blur-[2px] backdrop:opacity-0 open:backdrop:opacity-100 backdrop:transition-opacity backdrop:duration-[420ms] backdrop:ease-out opacity-0 translate-x-12 transition-[opacity,transform] duration-[420ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none open:flex open:flex-col">
+    <div class="px-6 sm:px-8 pt-6 pb-5 border-b border-hairline flex items-start justify-between gap-4 bg-canvas/50 shrink-0">
+      <div>
+        <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-accent">Liên hệ trực tiếp</p>
+        <h2 id="contact-drawer-title" class="mt-1.5 font-display font-semibold text-2xl sm:text-3xl text-ink leading-tight">Tư vấn đặt sách</h2>
+      </div>
+      <button type="button" data-contact-close aria-label="Đóng khung liên hệ" class="-mr-2 -mt-1 w-11 h-11 text-ink-muted hover:text-ink flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-xl shrink-0">
+        <svg class="w-5 h-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path vector-effect="non-scaling-stroke" d="M18 6 6 18"/><path vector-effect="non-scaling-stroke" d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+
+    <div data-contact-form-view class="flex-1 overflow-y-auto px-6 sm:px-8 py-5 sm:py-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <p class="text-sm leading-relaxed text-ink-secondary">
+        Để lại thông tin để đội ngũ Tủ sách hỗ trợ chọn ấn phẩm phù hợp, xin chữ ký tác giả hoặc tư vấn quà tặng doanh nghiệp.
+      </p>
+
+      <form data-contact-form class="mt-5 space-y-5" novalidate>
+        <div>
+          <span id="contact-book-label" class="block text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted mb-1">Ấn phẩm quan tâm</span>
+          <div data-book-picker class="relative">
+            <select id="contact-book" name="book_interest" class="sr-only" tabindex="-1" aria-hidden="true">
+              <option value="book-5">Việt Nam &amp; Thế giới: Chuyện kinh doanh &amp; Cuộc sống (2026)</option>
+              <option value="book-3">Nông sản Việt Nam &amp; Thế giới (2025)</option>
+              <option value="book-4">Overcoming Business Journeys — Ấn bản tiếng Anh (2024)</option>
+              <option value="book-2">Vượt lên, những con đường kinh doanh (2020)</option>
+              <option value="book-1">Sáng tạo không giới hạn trong kinh doanh (2017)</option>
+              <option value="combo-chao-lua">Combo Chảo Lửa Kinh Doanh (4 cuốn tiếng Việt)</option>
+              <option value="combo-hoa-hong">Combo Hoa Hồng Nhiều Gai (2 cuốn mới nhất)</option>
+            </select>
+
+            <button type="button" data-book-picker-trigger role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="contact-book-listbox" aria-labelledby="contact-book-label contact-book-value" class="w-full min-h-[44px] py-2 border-0 border-b border-hairline bg-transparent flex items-center justify-between gap-3 text-left transition-colors hover:border-ink-muted focus:border-ink focus-visible:outline-none focus-visible:border-accent cursor-pointer">
+              <span class="min-w-0 flex items-baseline gap-2.5">
+                <span data-book-picker-tag class="w-10 shrink-0 font-display font-bold text-xs tabular-nums tracking-[0.04em] text-accent">2026</span>
+                <span id="contact-book-value" data-book-picker-label class="text-sm font-medium text-ink truncate">Việt Nam &amp; Thế giới: Chuyện kinh doanh &amp; Cuộc sống</span>
+              </span>
+              <svg data-book-picker-chevron class="w-4 h-4 text-ink-muted shrink-0 transition-transform duration-200" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+
+            <div id="contact-book-listbox" data-book-picker-list role="listbox" aria-labelledby="contact-book-label" class="hidden absolute left-0 right-0 top-full mt-1.5 z-30 rounded-xl bg-surface border border-hairline shadow-[0_18px_38px_-12px_rgba(10,36,84,0.2)] p-1 space-y-0.5 max-h-[280px] overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+              <button type="button" role="option" aria-selected="true" data-book-option data-value="book-5" data-tag="2026" data-label="Việt Nam &amp; Thế giới: Chuyện kinh doanh &amp; Cuộc sống" class="w-full px-2.5 py-2 rounded-lg flex items-center justify-between gap-2 text-left bg-canvas/80 hover:bg-canvas focus-visible:outline-none focus-visible:bg-canvas transition-colors">
+                <span class="min-w-0 flex items-baseline gap-2.5">
+                  <span class="w-10 shrink-0 font-display font-bold text-[11px] tabular-nums tracking-[0.04em] text-accent">2026</span>
+                  <span class="text-[13px] font-medium text-ink truncate">Việt Nam &amp; Thế giới: Chuyện kinh doanh &amp; Cuộc sống</span>
+                </span>
+                <svg data-book-option-check class="w-3.5 h-3.5 text-accent shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </button>
+              <button type="button" role="option" aria-selected="false" data-book-option data-value="book-3" data-tag="2025" data-label="Nông sản Việt Nam &amp; Thế giới" class="w-full px-2.5 py-2 rounded-lg flex items-center justify-between gap-2 text-left hover:bg-canvas focus-visible:outline-none focus-visible:bg-canvas transition-colors">
+                <span class="min-w-0 flex items-baseline gap-2.5">
+                  <span class="w-10 shrink-0 font-display font-bold text-[11px] tabular-nums tracking-[0.04em] text-ink-muted">2025</span>
+                  <span class="text-[13px] font-medium text-ink truncate">Nông sản Việt Nam &amp; Thế giới</span>
+                </span>
+                <svg data-book-option-check class="w-3.5 h-3.5 text-accent shrink-0 hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </button>
+              <button type="button" role="option" aria-selected="false" data-book-option data-value="book-4" data-tag="2024" data-label="Overcoming Business Journeys · Tiếng Anh" class="w-full px-2.5 py-2 rounded-lg flex items-center justify-between gap-2 text-left hover:bg-canvas focus-visible:outline-none focus-visible:bg-canvas transition-colors">
+                <span class="min-w-0 flex items-baseline gap-2.5">
+                  <span class="w-10 shrink-0 font-display font-bold text-[11px] tabular-nums tracking-[0.04em] text-ink-muted">2024</span>
+                  <span class="text-[13px] font-medium text-ink truncate">Overcoming Business Journeys <span class="font-normal text-ink-muted">· Tiếng Anh</span></span>
+                </span>
+                <svg data-book-option-check class="w-3.5 h-3.5 text-accent shrink-0 hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </button>
+              <button type="button" role="option" aria-selected="false" data-book-option data-value="book-2" data-tag="2020" data-label="Vượt lên, những con đường kinh doanh" class="w-full px-2.5 py-2 rounded-lg flex items-center justify-between gap-2 text-left hover:bg-canvas focus-visible:outline-none focus-visible:bg-canvas transition-colors">
+                <span class="min-w-0 flex items-baseline gap-2.5">
+                  <span class="w-10 shrink-0 font-display font-bold text-[11px] tabular-nums tracking-[0.04em] text-ink-muted">2020</span>
+                  <span class="text-[13px] font-medium text-ink truncate">Vượt lên, những con đường kinh doanh</span>
+                </span>
+                <svg data-book-option-check class="w-3.5 h-3.5 text-accent shrink-0 hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </button>
+              <button type="button" role="option" aria-selected="false" data-book-option data-value="book-1" data-tag="2017" data-label="Sáng tạo không giới hạn trong kinh doanh" class="w-full px-2.5 py-2 rounded-lg flex items-center justify-between gap-2 text-left hover:bg-canvas focus-visible:outline-none focus-visible:bg-canvas transition-colors">
+                <span class="min-w-0 flex items-baseline gap-2.5">
+                  <span class="w-10 shrink-0 font-display font-bold text-[11px] tabular-nums tracking-[0.04em] text-ink-muted">2017</span>
+                  <span class="text-[13px] font-medium text-ink truncate">Sáng tạo không giới hạn trong kinh doanh</span>
+                </span>
+                <svg data-book-option-check class="w-3.5 h-3.5 text-accent shrink-0 hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </button>
+              <button type="button" role="option" aria-selected="false" data-book-option data-value="combo-chao-lua" data-tag="COMBO" data-label="Combo Chảo Lửa Kinh Doanh · 4 cuốn tiếng Việt" class="w-full px-2.5 py-2 rounded-lg flex items-center justify-between gap-2 text-left hover:bg-canvas focus-visible:outline-none focus-visible:bg-canvas transition-colors">
+                <span class="min-w-0 flex items-baseline gap-2.5">
+                  <span class="w-10 shrink-0 font-display font-bold text-[11px] tabular-nums tracking-[0.04em] text-accent">COMBO</span>
+                  <span class="text-[13px] font-medium text-ink truncate">Combo Chảo Lửa Kinh Doanh <span class="font-normal text-ink-muted">· 4 cuốn</span></span>
+                </span>
+                <svg data-book-option-check class="w-3.5 h-3.5 text-accent shrink-0 hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </button>
+              <button type="button" role="option" aria-selected="false" data-book-option data-value="combo-hoa-hong" data-tag="COMBO" data-label="Combo Hoa Hồng Nhiều Gai · 2 cuốn mới nhất" class="w-full px-2.5 py-2 rounded-lg flex items-center justify-between gap-2 text-left hover:bg-canvas focus-visible:outline-none focus-visible:bg-canvas transition-colors">
+                <span class="min-w-0 flex items-baseline gap-2.5">
+                  <span class="w-10 shrink-0 font-display font-bold text-[11px] tabular-nums tracking-[0.04em] text-accent">COMBO</span>
+                  <span class="text-[13px] font-medium text-ink truncate">Combo Hoa Hồng Nhiều Gai <span class="font-normal text-ink-muted">· 2 cuốn</span></span>
+                </span>
+                <svg data-book-option-check class="w-3.5 h-3.5 text-accent shrink-0 hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-5">
+          <div>
+            <label for="contact-name" class="block text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted mb-1">Họ và tên <span class="text-accent">*</span></label>
+            <input id="contact-name" type="text" name="customer_name" autocomplete="name" required placeholder="Nguyễn Văn A" class="w-full min-h-[44px] py-2 border-0 border-b border-hairline bg-transparent rounded-none text-sm text-ink placeholder:text-ink-muted/55 focus:border-ink focus-visible:outline-none focus-visible:border-accent transition-colors">
+          </div>
+
+          <div>
+            <label for="contact-phone" class="block text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted mb-1">Số điện thoại <span class="text-accent">*</span></label>
+            <input id="contact-phone" type="tel" inputmode="tel" name="customer_phone" autocomplete="tel" required placeholder="0901 234 567" class="w-full min-h-[44px] py-2 border-0 border-b border-hairline bg-transparent rounded-none text-sm text-ink placeholder:text-ink-muted/55 focus:border-ink focus-visible:outline-none focus-visible:border-accent transition-colors">
+          </div>
+        </div>
+
+        <div>
+          <label for="contact-email" class="block text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted mb-1">Email (nếu có)</label>
+          <input id="contact-email" type="email" name="customer_email" autocomplete="email" placeholder="email@congty.vn" class="w-full min-h-[44px] py-2 border-0 border-b border-hairline bg-transparent rounded-none text-sm text-ink placeholder:text-ink-muted/55 focus:border-ink focus-visible:outline-none focus-visible:border-accent transition-colors">
+        </div>
+
+        <div>
+          <label for="contact-note" class="block text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted mb-1">Nội dung cần tư vấn</label>
+          <textarea id="contact-note" name="customer_note" rows="3" placeholder="VD: Cần tư vấn quà tặng doanh nghiệp, xin chữ ký đề tên..." class="w-full py-2 border-0 border-b border-hairline bg-transparent rounded-none text-sm text-ink placeholder:text-ink-muted/55 focus:border-ink focus-visible:outline-none focus-visible:border-accent transition-colors resize-none"></textarea>
+        </div>
+
+        <p data-contact-error class="hidden px-3.5 py-2.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium" role="alert"></p>
+
+        <div class="pt-3 space-y-3">
+          <button type="submit" class="group w-full min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 rounded-xl bg-ink text-white text-sm font-medium hover:bg-accent transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
+            <span>Gửi yêu cầu tư vấn</span>
+            <svg class="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <p class="text-xs text-ink-muted text-center">Đội ngũ Tủ sách sẽ phản hồi trong giờ hành chính.</p>
+        </div>
+      </form>
+    </div>
+
+    <div data-contact-success-view class="hidden flex-1 p-8 flex flex-col items-center justify-center text-center">
+      <div class="w-12 h-12 rounded-xl bg-surface-alt text-accent flex items-center justify-center mb-5">
+        <svg class="w-5 h-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      </div>
+      <h3 data-contact-success-heading tabindex="-1" class="font-display font-semibold text-2xl sm:text-3xl text-ink focus:outline-none">Đã ghi nhận thông tin</h3>
+      <p class="mt-2.5 text-sm text-ink-secondary max-w-xs leading-relaxed">Đây là bản demo giao diện; yêu cầu tư vấn chưa được gửi tới máy chủ.</p>
+      <button type="button" data-contact-new class="mt-7 min-h-[46px] inline-flex items-center justify-center gap-2.5 px-7 rounded-xl border border-ink text-ink text-sm font-medium hover:bg-ink hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">Tiếp tục xem sách</button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
