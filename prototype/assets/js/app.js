@@ -1005,7 +1005,7 @@
       const getStoryLockY = () => Math.max(0, heroStage.offsetTop + heroStage.offsetHeight - window.innerHeight);
 
       const snapToHeroStage = (targetTop) => {
-        window.__heroSnapLockUntil = Date.now() + 700;
+        window.__heroSnapLockUntil = Date.now() + 780;
         window.scrollTo({ top: targetTop, behavior: reduceMotion ? 'auto' : 'smooth' });
       };
 
@@ -1017,12 +1017,12 @@
           return;
         }
         const lockY = getStoryLockY();
-        if (!showingStories && window.scrollY < 40 && e.deltaY > 4) {
+        if (!showingStories && window.scrollY < lockY * 0.7 && e.deltaY > 4) {
           e.preventDefault();
           snapToHeroStage(lockY);
           return;
         }
-        if (showingStories && window.scrollY <= lockY + 12 && e.deltaY < -4) {
+        if (showingStories && window.scrollY <= lockY + 16 && e.deltaY < -4) {
           e.preventDefault();
           snapToHeroStage(0);
         }
@@ -1044,16 +1044,22 @@
         }
         const dy = e.touches[0].clientY - heroTouchY;
         const lockY = getStoryLockY();
-        if (!showingStories && window.scrollY < 40 && dy < -18) {
+        if (!showingStories && window.scrollY < lockY * 0.7 && dy < -14) {
           heroTouchActive = false;
           e.preventDefault();
           snapToHeroStage(lockY);
           return;
         }
-        if (showingStories && window.scrollY <= lockY + 12 && dy > 24) {
+        if (showingStories && window.scrollY <= lockY + 24 && dy > 18) {
           heroTouchActive = false;
           e.preventDefault();
           snapToHeroStage(0);
+          return;
+        }
+        if (window.scrollY > lockY + 24 && window.scrollY < lockY + 220 && dy > 22) {
+          heroTouchActive = false;
+          e.preventDefault();
+          snapToHeroStage(lockY);
         }
       }, { passive: false });
 
